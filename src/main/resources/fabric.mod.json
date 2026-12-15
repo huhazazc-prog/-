@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "zclient",
+  "version": "${version}",
+  "name": "ZClient",
+  "description": "Mobile visual client",
+  "environment": "client",
+  "entrypoints": { "client": ["zclient.ZClient"] },
+  "depends": {
+    "fabricloader": ">=0.11.0",
+    "fabric": "*",
+    "minecraft": "1.16.5"
+  }
+}
