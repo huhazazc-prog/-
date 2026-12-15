@@ -4,10 +4,12 @@ import net.minecraft.client.util.math.MatrixStack;
 
 public abstract class Module {
     public final String name;
+    public final Category category;
     private boolean enabled;
 
-    protected Module(String name, boolean enabledByDefault) {
+    protected Module(String name, Category category, boolean enabledByDefault) {
         this.name = name;
+        this.category = category;
         this.enabled = enabledByDefault;
     }
 
